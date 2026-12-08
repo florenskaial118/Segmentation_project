@@ -1,0 +1,9 @@
+torch>=2.2
+torchvision>=0.17
+numpy
+pillow
+pandas
+matplotlib
+tqdm
+jupyter
+jinja2

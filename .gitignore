@@ -1,0 +1,10 @@
+# Данные: скачиваются ноутбуком автоматически
+data/
+
+# Веса моделей — тяжёлые; таблица results.csv в репозитории
+checkpoints/
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
